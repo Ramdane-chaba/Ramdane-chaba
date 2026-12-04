@@ -1,6 +1,4 @@
-# Bonjour, je suis Ramdane Chaba 👋
-
-Étudiant en **Data & IA à HETIC**, je conçois des pipelines de données, des modèles de machine learning et des applications d'IA générative, de la donnée brute jusqu'au dashboard.
+Hello ,je conçois des pipelines de données, des modèles de machine learning et des applications d'IA générative, de la donnée brute jusqu'au dashboard.
 
 - 🔧 **Data engineering** : pipelines ETL avec Apache Spark, stack ELK, Docker
 - 🤖 **Machine learning** : classification, régression, CNN sur données industrielles
